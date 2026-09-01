@@ -32,7 +32,9 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-<div style="position: relative; padding-bottom: 64.8014440433213%; height: 0;"><iframe src="https://www.loom.com/embed/4681f6b28aa146c7b152ad82c10ecc7b" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
+## 🎥 Demo
+
+[▶️ Watch the Project Demo on Loom](https://www.loom.com/share/4681f6b28aa146c7b152ad82c10
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  
