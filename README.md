@@ -35,7 +35,7 @@ Here's a walkthrough of implemented user stories:
 [▶️ Watch the Project Demo on Loom](https://www.loom.com/share/4681f6b28aa146c7b152ad82c10
 
 <a href="https://www.loom.com/share/4681f6b28aa146c7b152ad82c10ecc7b">
-  Watch the Demo Video
+  <img style="max-width:600px;" src="https://cdn.loom.com/sessions/thumbnails/4681f6b28aa146c7b152ad82c10ecc7b-with-play.gif">
 </a>
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  
