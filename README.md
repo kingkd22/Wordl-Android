@@ -32,8 +32,6 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-## 🎥 Demo
-
 [▶️ Watch the Project Demo on Loom](https://www.loom.com/share/4681f6b28aa146c7b152ad82c10
 
 <!-- Replace this with whatever GIF tool you used! -->
