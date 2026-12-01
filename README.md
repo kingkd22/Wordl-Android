@@ -32,7 +32,7 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-[▶️ Watch the Project Demo on Loom](https://www.loom.com/share/4681f6b28aa146c7b152ad82c10
+[▶️ Watch the Project Demo on Loom](https://www.loom.com/share/4681f6b28aa146c7b152ad82c10ecc7b)
 
 <a href="https://www.loom.com/share/4681f6b28aa146c7b152ad82c10ecc7b">
   <img style="max-width:600px;" src="https://cdn.loom.com/sessions/thumbnails/4681f6b28aa146c7b152ad82c10ecc7b-with-play.gif">
